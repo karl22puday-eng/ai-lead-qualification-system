@@ -1,0 +1,155 @@
+{
+    "name":  "01 KB Ingestion",
+    "nodes":  [
+                  {
+                      "parameters":  {
+
+                                     },
+                      "id":  "node-trigger",
+                      "name":  "Manual Trigger",
+                      "type":  "n8n-nodes-base.manualTrigger",
+                      "typeVersion":  1,
+                      "position":  [
+                                       240,
+                                       300
+                                   ]
+                  },
+                  {
+                      "parameters":  {
+                                         "mode":  "runOnceForAllItems",
+                                         "jsCode":  "const docs = [\r\n    {\r\n        \"source\":  \"services.md\",\r\n        \"text\":  \"# Xenogliph — Services\\n\\nXenogliph is an AI automation and workflow consultancy. We help small and mid-sized\\nbusinesses turn manual, repetitive operations into reliable automated systems — built\\nmostly on n8n, integrated with the tools teams already use, and augmented with AI where\\nit adds real value. We are a small senior team working remotely in English and French.\\n\\n## What we do\\n\\n### 1. Workflow automation (n8n)\\nWe design and build production-grade automations: lead intake, CRM sync, invoicing,\\nonboarding, reporting, and internal ops. Every workflow is built to be idempotent,\\nobservable, and failure-handled — no brittle \\\"happy path only\\\" automations. We can work\\nin your n8n instance (self-hosted or Cloud) or stand one up for you.\\n\\n### 2. AI agents \\u0026 LLM integration\\nWe build AI features that do real work: lead qualification and scoring, document\\nclassification, support-ticket triage, content drafting, and data extraction. We use\\nstructured, grounded prompting so outputs are deterministic and auditable — not a\\nchatbot that hallucinates. Models are chosen per task (Groq, OpenAI, Gemini, Claude).\\n\\n### 3. RAG \\u0026 knowledge systems\\nRetrieval-augmented systems so an AI can answer from *your* documents, not the open\\ninternet. We handle chunking, embeddings, a vector store (pgvector/Supabase, Pinecone),\\nand retrieval tuning. Used for internal knowledge bots, customer-facing assistants, and\\ngrounded qualification.\\n\\n### 4. System integration\\nConnecting the tools you already run — CRMs (HubSpot, Pipedrive), Supabase/Postgres,\\nGoogle Workspace, Slack, Telegram, Stripe, and any REST API. Correct auth, retries,\\nrate-limit handling, and webhooks that validate input at the edge.\\n\\n### 5. Automation audit \\u0026 strategy\\nA fixed-scope review of your current operations to find the highest-ROI automation\\nopportunities, with a prioritized roadmap and effort/impact estimates. A good low-risk\\nstarting point if you\\u0027re not sure where to begin.\\n\\n## How we work\\nDiscovery call → fixed-scope written proposal → 50% deposit → build in short increments\\nwith a shared review environment → handoff with documentation and exported workflows.\\nYou own everything we build. We communicate over Slack with weekly check-ins.\\n\\n## What we don\\u0027t do\\nWe don\\u0027t do generic web/marketing-site design, ongoing paid-ad management, or staff\\naugmentation (we\\u0027re not a body shop). We don\\u0027t ship automations we haven\\u0027t tested\\nagainst failure cases. For work outside our scope we refer trusted partners.\\n\"\r\n    },\r\n    {\r\n        \"source\":  \"pricing.md\",\r\n        \"text\":  \"# Xenogliph — Pricing\\n\\nAll prices are in USD and are starting points. Final quotes are fixed in a written\\nproposal after a free discovery call. We take a 50% deposit to start and the balance on\\ndelivery. We work fixed-scope, not open-ended hourly, so you know the cost upfront.\\n\\n## Engagements\\n\\n### Automation Audit — $900 (flat)\\nBest for: teams unsure where to start.\\n- Review of your current tools, processes, and pain points\\n- Prioritized roadmap of automation opportunities with effort/impact scoring\\n- 60-minute findings walkthrough\\n- Fully credited toward a project if you proceed within 30 days\\n- Timeline: ~1 week\\n\\n### Starter Automation — from $2,500\\nBest for: automating one well-defined workflow end to end.\\n- One production workflow (e.g. lead intake → CRM → notifications)\\n- Full error handling, idempotency, and a test pass against failure cases\\n- Documentation + exported workflow JSON, deployed to your n8n\\n- 1 round of revisions\\n- Timeline: ~2 weeks\\n\\n### Automation System — from $7,500\\nBest for: connecting several workflows into a reliable system.\\n- Multiple integrated workflows + shared sub-workflows\\n- AI agent or RAG component included (e.g. qualification, classification, KB assistant)\\n- Observability: error alerting, logging, run history\\n- 2 rounds of revisions per milestone\\n- Timeline: ~4–6 weeks\\n\\n### AI Platform Build — from $18,000\\nBest for: a custom AI-driven product or internal platform.\\n- Custom AI agents, RAG over your knowledge base, vector store, and API integrations\\n- Dedicated project lead, weekly calls, staged delivery\\n- Timeline: 8+ weeks, scoped per project\\n\\n## Care \\u0026 support (retainers)\\n- **Maintain — $300/mo:** monitoring, fixes, minor changes, up to 3 hours/mo.\\n- **Partner — $850/mo:** everything in Maintain, up to 10 hours/mo, priority response,\\n  monthly optimization review and new-automation backlog.\\n\\n## Notes\\nWe don\\u0027t take hourly-only engagements for new clients. Rush delivery (under your scoped\\ntimeline) adds a 25% expedite fee. For budgets under $2,500, the Automation Audit is the\\nrecommended entry point.\\n\"\r\n    },\r\n    {\r\n        \"source\":  \"faq.md\",\r\n        \"text\":  \"# Xenogliph — FAQ\\n\\n**What does Xenogliph do?**\\nWe\\u0027re an AI automation and workflow consultancy. We build production-grade automations\\n(mostly on n8n), AI agents, and RAG knowledge systems, and we integrate the tools your\\nbusiness already uses. In short: we turn manual, repetitive work into reliable automated\\nsystems.\\n\\n**How much does it cost?**\\nEngagements start at a flat $900 for an Automation Audit, $2,500 for a single Starter\\nAutomation, $7,500 for a multi-workflow Automation System, and $18,000+ for a custom AI\\nPlatform Build. Everything is fixed-scope after a free discovery call.\\n\\n**Where do I start if I don\\u0027t know what to automate?**\\nThe $900 Automation Audit. We review your tools and processes and hand back a prioritized\\nroadmap with effort/impact scoring — and we credit the full $900 toward a project if you\\nmove forward within 30 days.\\n\\n**How long do projects take?**\\nA Starter Automation is about 2 weeks, an Automation System 4–6 weeks, and a Platform\\nBuild 8+ weeks. Rush timelines add a 25% expedite fee.\\n\\n**Do you work in my n8n instance or your own?**\\nEither. We can build directly in your n8n (Cloud or self-hosted) or stand one up for you\\nand hand it over. You own everything we build, including exported workflow JSON.\\n\\n**What AI models do you use?**\\nWe pick the model per task — Groq (Llama) for fast reasoning, Google Gemini for\\nembeddings, and OpenAI or Claude where they fit best. We use structured, grounded\\nprompting so outputs are deterministic and auditable, not a hallucinating chatbot.\\n\\n**Can the AI answer questions about my business specifically?**\\nYes — that\\u0027s what our RAG work does. We embed your documents into a vector store\\n(Supabase/pgvector, Pinecone) so the AI answers from your knowledge, not the open web.\\n\\n**What tools do you integrate with?**\\nCRMs (HubSpot, Pipedrive), Supabase/Postgres, Google Workspace, Slack, Telegram, Stripe,\\nand essentially any REST API or webhook. We handle auth, retries, and rate limits\\nproperly.\\n\\n**Do you build websites or run ads?**\\nNo. We don\\u0027t do marketing-site design or paid-ad management. We focus on automation, AI,\\nand integration. We\\u0027re happy to refer partners for design or ads.\\n\\n**Do you offer ongoing support?**\\nYes — retainers start at $300/mo (Maintain) for monitoring and minor changes, and\\n$850/mo (Partner) for larger ongoing work with priority response and monthly reviews.\\n\\n**How reliable are the automations?**\\nEvery workflow we ship is idempotent (safe to re-run, no duplicate records), handles\\nfailures (timeouts, bad input, rate limits), and is tested against those cases before\\nhandoff. We also set up error alerting so you know if something breaks.\\n\\n**Where are you located?**\\nWe\\u0027re a small senior remote team working across North America and Europe, in English and\\nFrench. Most communication is over Slack with weekly check-in calls.\\n\\n**How do I get started?**\\nSend your name, email, and a short description of what you\\u0027re trying to automate through\\nour contact form. We\\u0027ll reply to book a free discovery call and scope a fixed proposal.\\n\"\r\n    }\r\n];\n\nconst MAX = 600; // target chunk size in characters\nconst items = [];\nfor (const doc of docs) {\n  const paras = doc.text.split(/\\n\\s*\\n/).map(p =\u003e p.trim()).filter(Boolean);\n  let buf = \u0027\u0027;\n  for (const p of paras) {\n    const candidate = buf ? buf + \u0027\\n\\n\u0027 + p : p;\n    if (candidate.length \u003e MAX \u0026\u0026 buf) {\n      items.push({ json: { content: buf, source: doc.source } });\n      buf = p;\n    } else {\n      buf = candidate;\n    }\n  }\n  if (buf) items.push({ json: { content: buf, source: doc.source } });\n}\nreturn items;"
+                                     },
+                      "id":  "node-chunk",
+                      "name":  "Chunk Docs",
+                      "type":  "n8n-nodes-base.code",
+                      "typeVersion":  2,
+                      "position":  [
+                                       460,
+                                       300
+                                   ]
+                  },
+                  {
+                      "parameters":  {
+                                         "method":  "POST",
+                                         "url":  "https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:embedContent",
+                                         "authentication":  "genericCredentialType",
+                                         "genericAuthType":  "httpHeaderAuth",
+                                         "sendBody":  true,
+                                         "specifyBody":  "json",
+                                         "jsonBody":  "={{ JSON.stringify({ model: \"models/gemini-embedding-001\", content: { parts: [ { text: $json.content } ] }, outputDimensionality: 768 }) }}",
+                                         "options":  {
+
+                                                     }
+                                     },
+                      "id":  "node-embed",
+                      "name":  "Embed (Gemini)",
+                      "type":  "n8n-nodes-base.httpRequest",
+                      "typeVersion":  4.2,
+                      "position":  [
+                                       680,
+                                       300
+                                   ],
+                      "retryOnFail":  true,
+                      "maxTries":  3,
+                      "waitBetweenTries":  2000
+                  },
+                  {
+                      "parameters":  {
+                                         "mode":  "runOnceForEachItem",
+                                         "jsCode":  "// Runs once per item. $json = the Gemini embedding response for this chunk.\nconst vals = $json.embedding \u0026\u0026 $json.embedding.values;\nif (!Array.isArray(vals) || vals.length !== 768) {\n  throw new Error(\u0027Embedding missing or wrong dimension: \u0027 + (vals ? vals.length : \u0027none\u0027));\n}\nconst src = $(\u0027Chunk Docs\u0027).item.json;     // the matching chunk (paired item)\nreturn {\n  content: src.content,\n  metadata: { source: src.source },\n  embedding: \u0027[\u0027 + vals.join(\u0027,\u0027) + \u0027]\u0027     // pgvector accepts the bracketed string form\n};"
+                                     },
+                      "id":  "node-buildrow",
+                      "name":  "Build Row",
+                      "type":  "n8n-nodes-base.code",
+                      "typeVersion":  2,
+                      "position":  [
+                                       900,
+                                       300
+                                   ]
+                  },
+                  {
+                      "parameters":  {
+                                         "method":  "POST",
+                                         "url":  "https://sjomutxvmiatruokjgjy.supabase.co/rest/v1/kb_documents",
+                                         "authentication":  "predefinedCredentialType",
+                                         "nodeCredentialType":  "supabaseApi",
+                                         "sendHeaders":  true,
+                                         "headerParameters":  {
+                                                                  "parameters":  [
+                                                                                     {
+                                                                                         "name":  "Prefer",
+                                                                                         "value":  "return=minimal"
+                                                                                     }
+                                                                                 ]
+                                                              },
+                                         "sendBody":  true,
+                                         "specifyBody":  "json",
+                                         "jsonBody":  "={{ JSON.stringify({ content: $json.content, metadata: $json.metadata, embedding: $json.embedding }) }}",
+                                         "options":  {
+
+                                                     }
+                                     },
+                      "id":  "node-insert",
+                      "name":  "Insert (Supabase)",
+                      "type":  "n8n-nodes-base.httpRequest",
+                      "typeVersion":  4.2,
+                      "position":  [
+                                       1120,
+                                       300
+                                   ],
+                      "retryOnFail":  true,
+                      "maxTries":  3,
+                      "waitBetweenTries":  2000
+                  }
+              ],
+    "connections":  {
+                        "Manual Trigger":  {
+                                               "main":  [
+                                                            [
+                                                                {
+                                                                    "node":  "Chunk Docs",
+                                                                    "type":  "main",
+                                                                    "index":  0
+                                                                }
+                                                            ]
+                                                        ]
+                                           },
+                        "Chunk Docs":  {
+                                           "main":  [
+                                                        [
+                                                            {
+                                                                "node":  "Embed (Gemini)",
+                                                                "type":  "main",
+                                                                "index":  0
+                                                            }
+                                                        ]
+                                                    ]
+                                       },
+                        "Embed (Gemini)":  {
+                                               "main":  [
+                                                            [
+                                                                {
+                                                                    "node":  "Build Row",
+                                                                    "type":  "main",
+                                                                    "index":  0
+                                                                }
+                                                            ]
+                                                        ]
+                                           },
+                        "Build Row":  {
+                                          "main":  [
+                                                       [
+                                                           {
+                                                               "node":  "Insert (Supabase)",
+                                                               "type":  "main",
+                                                               "index":  0
+                                                           }
+                                                       ]
+                                                   ]
+                                      }
+                    },
+    "active":  false,
+    "settings":  {
+                     "executionOrder":  "v1"
+                 }
+}
