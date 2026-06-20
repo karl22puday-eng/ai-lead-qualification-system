@@ -17,7 +17,9 @@
 
 Submit the form as a high-intent lead and watch it get qualified, scored, stored, and surfaced on the dashboard in seconds.
 
-<!-- Add a 30-second demo GIF here once recorded: ![demo](assets/demo.gif) -->
+<p align="center">
+  <img src="assets/demo.gif" alt="End-to-end demo: capture form → AI qualification → scored lead on the dashboard" width="800" />
+</p>
 
 ---
 
