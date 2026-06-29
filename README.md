@@ -60,7 +60,7 @@ A fictional AI-automation agency (**Xenogliph**) needs to qualify inbound leads 
 
 ---
 
-## 🧱 Tech stack (100% free, no credit card)
+## 🧱 Tech stack
 
 | Layer | Tool | Role |
 |---|---|---|
